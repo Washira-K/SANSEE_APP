@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # sansee_app
 
 Sansee Application
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# SANSEE_APP
+This is a time management app that enables a user to set the day's targets and reminds them in the case of excessive screen time.
+>>>>>>> b56899f2a0d044f3c4a5965c7f4e2856c4aea9e6
